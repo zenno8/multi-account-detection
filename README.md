@@ -10,13 +10,13 @@ An agent skill and reference kit for **one account per person**: detect when sev
 
 ### Any agent, one command
 ```bash
-npx skills add bluehat8/multi-account-detection
+npx skills add zenno8/multi-account-detection
 ```
 The [skills CLI](https://github.com/vercel-labs/skills) detects your installed agents and links the skill into each one.
 
 ### Manual (global, all agents on the machine)
 ```bash
-git clone https://github.com/bluehat8/multi-account-detection ~/.agents/skills/multi-account-detection
+git clone https://github.com/zenno8/multi-account-detection ~/.agents/skills/multi-account-detection
 ```
 Then link it where each agent looks for skills, e.g. `~/.claude/skills/`, `~/.codex/skills/` (symlink on macOS/Linux, `New-Item -ItemType Junction` on Windows).
 
